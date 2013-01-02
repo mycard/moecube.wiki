@@ -75,5 +75,4 @@ Google+ mycard社群 <https://plus.google.com/communities/112748610591305626436>
 
 作者的项目主页 <https://github.com/zh99998/mycard>
 
-                                                                                                  2013.01.03                                                                        
-                                                                                                    MyCard
+2013.01.03  MyCard
