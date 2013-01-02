@@ -56,17 +56,14 @@
 **目前的管理员**
 
 
-[zh喵]
-zh99998 <zh99998@gmail.com> 
-+神楽坂玲奈 <https://plus.google.com/u/0/101873829070855379840>
+【zh喵】
+zh99998 <zh99998@gmail.com> +神楽坂玲奈 <https://plus.google.com/u/0/101873829070855379840>
 
-[神棍]
-悼亡圣约 <druids7@vip.qq.com> 
-+董祾祤 <https://plus.google.com/111066110858448462561>
+【神棍】
+悼亡圣约 <druids7@vip.qq.com> +董祾祤 <https://plus.google.com/111066110858448462561>
 
-[妹抖]
-Trickster <nekokun@lolidaisuki.net> 
-+松岡修造 <https://plus.google.com/u/0/107622002210434606023>              
+【T菌】
+Trickster <nekokun@lolidaisuki.net> +松岡修造 <https://plus.google.com/u/0/107622002210434606023>              
 
 
 **相关网址**
@@ -78,5 +75,5 @@ Google+ mycard社群 <https://plus.google.com/communities/112748610591305626436>
 
 作者的项目主页 <https://github.com/zh99998/mycard>
 
-2013.01.03                                                                        
-MyCard
+                                                                                                  2013.01.03                                                                        
+                                                                                                    MyCard
