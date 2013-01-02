@@ -69,7 +69,7 @@ Trickster <nekokun@lolidaisuki.net> +松岡修造 <https://plus.google.com/u/0/1
 **相关网址**
 
 
-MyCard官网 <my-card.in>
+MyCard官网 <http://my-card.in/>
 
 Google+ mycard社群 <https://plus.google.com/communities/112748610591305626436>
 
