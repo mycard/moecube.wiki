@@ -12,7 +12,7 @@
 
   <tfoot>
     <tr>
-      <td>结余</td>
+      <td colspan=4>总结余</td>
       <td>-83.98</td>
     </tr>
   </tfoot
