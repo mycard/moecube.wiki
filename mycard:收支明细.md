@@ -10,17 +10,17 @@
     </tr>     
   </thead>
 
-  <!--<tfoot>
+  <tfoot>
     <tr>
-      <td>Sum</td>
-      <td>$180</td>
+      <td>结余</td>
+      <td>-83.98</td>
     </tr>
-  </tfoot>-->
+  </tfoot
 
   <tbody>
     <tr>
       <td>2012-6-20</td>
-      <td> zh99998<zh99998@gmail.com> </td>
+      <td> zh99998 </td>
       <td>my-card.in 域名 两年</td>
       <td>83.98</td>
       <td>-83.98</td>
