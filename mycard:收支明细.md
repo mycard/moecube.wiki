@@ -3,6 +3,7 @@
     <tr>
       <th>日期</th>
       <th>操作人</th>
+      <th>项目</th>
       <th>金额</th>
       <th>结余</th>
       <th>备注</th>
@@ -20,9 +21,10 @@
     <tr>
       <td>2012-6-20</td>
       <td>@zh99998</td>
+      <td>my-card.in 域名 两年</td>
       <td>83.98</td>
       <td>-83.98</td>
-      <td> [2年,首年16.99](https://plus.google.com/u/0/107142103119739092775/posts/Z13uqn8ZyUf) </td>
+      <td>首年16.99</td>
     </tr>
   </tbody>
 </table>
