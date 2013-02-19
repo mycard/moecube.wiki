@@ -10,12 +10,12 @@
     </tr>     
   </thead>
 
-  <tfoot>
+  <!--<tfoot>
     <tr>
       <td colspan="4">总计</td>
       <td colspan="2">-83.98</td>
     </tr>
-  </tfoot
+  </tfoot>-->
 
   <tbody>
     <tr>
