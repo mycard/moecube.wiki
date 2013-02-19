@@ -2,7 +2,7 @@
   <thead>
     <tr>
       <th>日期</th>
-      <th>用户名</th>
+      <th>操作人</th>
       <th>项目</th>
       <th>金额</th>
       <th>结余</th>

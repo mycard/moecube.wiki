@@ -2,7 +2,7 @@
   <thead>
     <tr>
       <th>日期</th>
-      <th>操作人</th>
+      <th>用户名</th>
       <th>项目</th>
       <th>金额</th>
       <th>结余</th>
@@ -10,12 +10,12 @@
     </tr>     
   </thead>
 
-  <tfoot>
+  <!--<tfoot>
     <tr>
       <td colspan="4">总计</td>
       <td colspan="2">-83.98</td>
     </tr>
-  </tfoot
+  </tfoot>-->
 
   <tbody>
     <tr>
