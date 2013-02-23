@@ -4,7 +4,8 @@
 
 遇到问题请到 Google+ 的 [mycard 社群](https://plus.google.com/communities/112748610591305626436) 发帖。
 
-FAQ:
+FAQ
+---
 
 * [Google+](https://plus.google.com) 访问不到或 [Gravatar](cn.gravatar.com) 访问不到
   中国大陆用户请自行翻墙
