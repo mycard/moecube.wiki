@@ -50,8 +50,8 @@
 
 ## 相关链接
 
-[MyCard官网](http://my-card.in/)
+* [MyCard官网](http://my-card.in/)
 
-[Google+ mycard社群](https://plus.google.com/communities/112748610591305626436)
+* [Google+ mycard社群](https://plus.google.com/communities/112748610591305626436)
 
-[项目主页](https://github.com/zh99998/mycard)
+* [项目主页](https://github.com/zh99998/mycard)
