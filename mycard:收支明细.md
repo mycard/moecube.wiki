@@ -24,5 +24,7 @@
       <td>2012-2-19</td><td>悼亡圣约</td><td>捐款</td><td>1000</td><td>916.02</td><td>悼亡圣约</td>
     </tr><tr>
       <td>2012-2-19</td><td>折原九琉璃</td><td>捐款</td><td>50</td><td>966.02</td><td>折原九琉璃</td>
+    </tr><tr>
+      <td>2012-2-19</td><td>翻地博士</td><td>捐款</td><td>50</td><td>966.02</td><td>支持mycard，我的账号是翻地博士</td>
     </tr></tbody>
 </table>
