@@ -30,6 +30,8 @@
       <td>2013-2-28</td><td>-</td><td>捐款</td><td>1</td><td>1167.02</td><td>支持一下</td>
     </tr><tr>
       <td>2013-3-1</td><td>zh99998</td><td>服务器</td><td>-320</td><td>847.2</td><td>ultrakvm 2048 月付</td>
+    </tr><tr>
+      <td>2013-3-2</td><td>天之痕</td><td>服务器</td><td>-320</td><td>847.2</td><td>MYCARD用户名：天之痕</td>
     </tr></tbody>
 
 
