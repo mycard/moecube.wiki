@@ -16,5 +16,8 @@ Wind2009 <wind.jackey@qq.com> [+Jackey Zack](https://plus.google.com/10557144947
 【秀吉】
 神様と秀吉 <aaabacDJY@gmail.com> [+木下秀吉](https://plus.google.com/113632567782828267945/)
 
+【星零】
+星零 <281319495@qq.com> [+星零](https://plus.google.com/116959813117213077813) 
+
 【悠夏】
 悠夏丶 <youxiamiao@126.com> [+悠夏](https://plus.google.com/113355849092748712350/) 
