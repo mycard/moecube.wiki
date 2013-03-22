@@ -1,3 +1,5 @@
+以下是管理组成员，关于开发组成员，请参阅: http://my-card.in/humans.txt
+
 【zh喵】
 zh99998 <zh99998@gmail.com> [+神楽坂玲奈](https://plus.google.com/101873829070855379840)
 
