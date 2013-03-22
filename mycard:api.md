@@ -20,6 +20,8 @@ http://my-card.in/cards_de.json
 缩略大小 http://images.my-card.in/thumbnail/:id.jpg
 
 ## 对战相关
+### 对战服务器列表
+http://my-card.in/servers.json
 ### 房间列表
 获取房间列表 http://my-card.in/rooms.json  
 获取房间列表并实时更新 ws://my-card.in/rooms.json
