@@ -45,6 +45,6 @@
     </tr><tr>
       <td>2013-3-22</td><td>-</td><td>捐款</td><td>20</td><td>1458.2</td><td>加油，我支持你</td>
     </tr><tr>
-      <td>2013-3-25</td><td>-</td><td>服务器</td><td>-320</td><td>1138.2</td><td>ultrakvm 2048 月付</td>
+      <td>2013-3-25</td><td>zh99998</td><td>服务器</td><td>-320</td><td>1138.2</td><td>ultrakvm 2048 月付</td>
     </tr></tbody>
 </table>
