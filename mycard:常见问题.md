@@ -12,7 +12,7 @@ A4：请注意自己登陆的是iduel区还是ygocore区，mycard不支持iduel�
 
 Q5：为什么我无法连接到服务器？  
 A51：请注意自己的mycard是否为最新版本(目前为102)，打开mycard即可自动更新至最新版
-http://update.my-card.in/downloads/mycard-1.0.2-win32.7z
+http://update.my-card.in/downloads/mycard-1.0.2-win32.7z  
 A52：请尝试ping 122.0.65.70，若不行则：
 「网络和共享中心 更改适配器设置 你在用着的那个网络连接上右键属性 TCP/IPv4 使用下面的DNS 8.8.8.8」
 
