@@ -19,5 +19,7 @@
 $ [sudo] yum install gcc make ruby-devel rubygem-bundler SDL-devel SDL_mixer-devel SDL_ttf-devel SDL_image-devel wqy-microhei-fonts
 $ cd </path/to/mycard>
 $ bundle install
-$ ./mycard.sh
+$ ./mycard.sh  #只有第一次需要从命令行启动，之后会自动在应用程序中创建启动器
 ```
+
+Linux版本不支持输入法，因此请用第三方工具登录聊天室(通常系统会自带Empathy或Pidgin)，详情请参阅：[聊天室](https://github.com/zh99998/mycard/wiki/%E8%81%8A%E5%A4%A9%E5%AE%A4)
