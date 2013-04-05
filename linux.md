@@ -10,7 +10,7 @@
 
 在大多数发行版中，系统源里都提供了这些组件
 
-以下以fedora 18 x86-64 为例，如果您在使用其他发行版，请帮助我们完善这一页面
+以下以fedora为例，如果您在使用其他发行版，请帮助我们完善这一页面
 ## fedora 18 x86-64
 ```bash
 $ [sudo] yum install gcc make ruby-devel rubygem-bundler SDL-devel SDL_mixer-devel SDL_ttf-devel SDL_image-devel wqy-microhei-fonts
