@@ -6,9 +6,11 @@
 ## 安装
 从官网 [https://my-card.in](https://my-card.in) 下载mycard并解压
 安装以下依赖
+
 ### 系统依赖:
 * [Ruby (1.9.3)](http://www.ruby-lang.org/)
-* [文泉驿微米黑](http://wenq.org/wqy2/index.cgi?MicroHei)  
+* [文泉驿微米黑](http://wenq.org/wqy2/index.cgi?MicroHei)
+
 ### Ruby依赖:
 * rubysdl
 * eventmachine
@@ -39,7 +41,9 @@ $ sudo gem install rubysdl eventmachine em-http-request xmpp4r locale i18n ruby-
 ```
 
 ## 运行
+```bash
 $ cd </path/to/mycard>
 $ ./mycard.sh  #只有第一次需要从命令行启动，之后会自动在应用程序中创建启动器
+```
 
 Linux版本不支持输入法，因此请用第三方工具登录聊天室(通常系统会自带Empathy或Pidgin)，详情请参阅：[聊天室](https://github.com/zh99998/mycard/wiki/%E8%81%8A%E5%A4%A9%E5%AE%A4)
