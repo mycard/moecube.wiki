@@ -3,6 +3,9 @@
 > 目前我们只提供了64位版本，如果您在使用32位版本请帮助我们编译  
 > 联系方式: zh99998@gmail.com  
 
+下载:
+[https://my-card.in](https://my-card.in)
+
 依赖:
 * [Ruby (1.9.3)](http://www.ruby-lang.org/)
 * [Ruby/SDL](http://www.kmc.gr.jp/~ohai/rubysdl.en.html)
