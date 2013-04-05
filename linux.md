@@ -1,7 +1,7 @@
 从mycard 0.9.8版本开始，支持linux平台
-> 如果您正在使用linux并且喜欢mycard，请帮助我们维护mycard for linux，否则可能由于缺少维护而在某版本更新后不可用
-> 目前我们只提供了64位版本，如果您在使用32位版本请帮助我们编译
-> 联系方式: zh99998@gmail.com
+> 如果您正在使用linux并且喜欢mycard，请帮助我们维护mycard for linux，否则可能由于缺少维护而在某版本更新后不可用  
+> 目前我们只提供了64位版本，如果您在使用32位版本请帮助我们编译  
+> 联系方式: zh99998@gmail.com  
 
 依赖:
 [Ruby (1.9.3)](http://www.ruby-lang.org/)
