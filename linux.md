@@ -4,9 +4,9 @@
 > 联系方式: zh99998@gmail.com  
 
 依赖:
-[Ruby (1.9.3)](http://www.ruby-lang.org/)
-[Ruby/SDL](http://www.kmc.gr.jp/~ohai/rubysdl.en.html)
-[文泉驿微米黑](http://wenq.org/wqy2/index.cgi?MicroHei)
+* [Ruby (1.9.3)](http://www.ruby-lang.org/)
+* [Ruby/SDL](http://www.kmc.gr.jp/~ohai/rubysdl.en.html)
+* [文泉驿微米黑](http://wenq.org/wqy2/index.cgi?MicroHei)
 
 在大多数发行版中，系统源里都提供了这些组件
 
