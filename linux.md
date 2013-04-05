@@ -34,7 +34,7 @@ $ [sudo] yum install gcc make ruby-devel rubygem-bundler SDL-devel SDL_mixer-dev
 $ [sudo] gem install rubysdl eventmachine em-http-request xmpp4r locale i18n ruby-ogginfo sqlite3 zip websocket net-http-pipeline --no-ri --no-rdoc
 ```
 
-### ubuntu Ubuntu 12.04 LTS x86-64
+### Ubuntu 12.04 LTS x86-64
 ```bash
 $ [sudo] apt-get install gcc make ruby1.9.3 libsqlite-dev libsdl-dev libsdl-ttf2.0-dev libsdl-mixer1.2-dev libsdl-sge-dev ttf-wqy-microhei 
 $ [sudo] gem install rubysdl eventmachine em-http-request xmpp4r locale i18n ruby-ogginfo sqlite3 zip websocket net-http-pipeline --no-ri --no-rdoc
