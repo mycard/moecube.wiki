@@ -3,12 +3,12 @@
 > 目前我们只提供了64位版本，如果您在使用32位版本请帮助我们编译  
 > 联系方式: zh99998@gmail.com  
 
-安装:
+## 安装
 从官网 [https://my-card.in](https://my-card.in) 下载mycard并解压
-安装以下依赖：
+安装以下依赖
 系统依赖:
 * [Ruby (1.9.3)](http://www.ruby-lang.org/)
-* [文泉驿微米黑](http://wenq.org/wqy2/index.cgi?MicroHei)
+* [文泉驿微米黑](http://wenq.org/wqy2/index.cgi?MicroHei)  
 Ruby依赖:
 * rubysdl
 * eventmachine
