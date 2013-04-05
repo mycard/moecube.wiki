@@ -25,9 +25,9 @@
 * net-http-pipeline
 
 
-在大多数发行版中，系统源里都提供了这些组件
+系统依赖可以用发行版提供的源来安装，ruby依赖可以用rubygems来安装
 
-以下以fedora和ubuntu为例，如果您在使用其他发行版，请帮助我们完善这一页面
+以下以fedora和ubuntu为例，如果您在使用其他发行版，请自行Google解决方案并帮助我们完善这一页面 (登录github直接编辑本页)
 ### fedora 18 x86-64
 ```bash
 $ [sudo] yum install gcc make ruby-devel rubygem-bundler SDL-devel SDL_mixer-devel SDL_ttf-devel SDL_image-devel wqy-microhei-fonts
