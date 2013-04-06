@@ -1,4 +1,4 @@
-Q0: 为什么论坛上不去
+Q0: 为什么论坛上不去  
 A0: mycard论坛在 [Google+](https://plus.google.com/) , 中国大陆用户需要翻墙
 
 Q1：怎么注册mycard？  
