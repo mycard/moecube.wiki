@@ -33,7 +33,7 @@
     </tr><tr>
       <td>2013-3-2</td><td>天之痕</td><td>捐款</td><td>50</td><td>897.2</td><td>MYCARD用户名：天之痕</td>
     </tr><tr>
-      <td>2013-3-10</td><td>馆长脸</td><td>捐款</td><td>500</td><td>1397.2</td><td>馆长脸</td>
+      <td>2013-3-10</td><td>Trickster</td><td>捐款</td><td>500</td><td>1397.2</td><td>馆长脸</td>
     </tr><tr>
       <td>2013-3-10</td><td>-</td><td>捐款</td><td>8</td><td>1405.2</td><td>剩的</td>
     </tr><tr>
@@ -46,5 +46,8 @@
       <td>2013-3-22</td><td>-</td><td>捐款</td><td>20</td><td>1458.2</td><td>加油，我支持你</td>
     </tr><tr>
       <td>2013-3-25</td><td>zh99998</td><td>服务器</td><td>-320</td><td>1138.2</td><td>ultrakvm 2048 月付</td>
-    </tr></tbody>
+    </tr><tr>
+      <td>2013-3-25</td><td>夏离</td><td>捐款</td><td>100</td><td>1238.2</td><td>夏离</td>
+    </tr>
+</tbody>
 </table>
