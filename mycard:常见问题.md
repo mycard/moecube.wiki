@@ -13,8 +13,8 @@ A3：标题菜单-设置-BGM-去掉勾
 Q4：为什么老是提示“出现一个Bug”？&为什么一按登陆就黑屏？  
 A4：请注意自己登陆的是iduel区还是ygocore区，mycard不支持iduel区对战。还是不行请到 [mycard社群](https://plus.google.com/communities/112748610591305626436) 发帖反馈 (上不去的话参见第0条)
 
-Q5：如何更换头像？
-A5：https://github.com/zh99998/mycard/wiki/mycard:%E5%A4%B4%E5%83%8F
+Q5：如何更换头像？  
+A5：参阅: [mycard:头像](https://github.com/zh99998/mycard/wiki/mycard:%E5%A4%B4%E5%83%8F)
 
 Q6：为什么我无法连接到服务器？  
 A61：请注意自己的mycard是否为最新版本，打开mycard即可自动更新至最新版 
@@ -24,7 +24,7 @@ A62：请尝试ping 122.0.65.70，若不行则：
 Q7：为什么我的大厅列表一片空白？  
 A7：请调整「房间筛选」，确保没有把服务器全部勾掉，还是不行请到 [mycard社群](https://plus.google.com/communities/112748610591305626436) 发帖反馈 (上不去的话参见第0条)
 
-Q8：**为什么无法认证？  **
+Q8：** 为什么无法认证？  **
 A8：未知原因，可进入灰名房间（D E前缀房间）
 
 Q9：**为什么游戏的时候字体变为方块？  **
