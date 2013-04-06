@@ -1,5 +1,5 @@
 Q0: 论坛上不去  
-A0: mycard论坛在 [Google+](https://plus.google.com/) , 中国大陆用户需要翻墙
+A0: [mycard论坛](https://plus.google.com/communities/112748610591305626436) 在 [Google+](https://plus.google.com/) , 中国大陆用户需要翻墙
 
 Q1：怎么注册mycard？  
 A1：http://my-card.in/register, 您也可以不注册mycard,直接用您的 [Google账号](https://www.google.com/accounts) 登录，详情请参阅: [用户](https://github.com/zh99998/mycard/wiki/%E7%94%A8%E6%88%B7)
