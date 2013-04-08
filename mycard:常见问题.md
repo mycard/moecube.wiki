@@ -2,7 +2,7 @@ Q0: **论坛上不去**
 A0: [mycard论坛](https://plus.google.com/communities/112748610591305626436) 在 [Google+](https://plus.google.com/) , 中国大陆用户需要翻墙
 
 Q1: 怎么注册mycard？  
-A1: http://my-card.in/register, 您也可以不注册mycard,直接用您的 [Google账号](https://www.google.com/accounts) 登录，详情请参阅: [用户](https://github.com/zh99998/mycard/wiki/%E7%94%A8%E6%88%B7)
+A1: http://my-card.in/register, 您也可以不注册mycard,直接用您的 [Google账号](https://www.google.com/accounts) 登录，详情请参阅: [用户](https://github.com/mycard/mycard/wiki/%E7%94%A8%E6%88%B7)
 
 Q2: 如何下载mycard？  
 A2: mycard官网首页: [https://my-card.in/](https://my-card.in/) → 立即下载
@@ -14,7 +14,7 @@ Q4: 为什么老是提示“出现一个Bug”？&为什么一按登陆就黑屏
 A4: 请注意自己登陆的是iduel区还是ygocore区，mycard不支持iduel区对战。还是不行请到 [mycard社群](https://plus.google.com/communities/112748610591305626436) 发帖反馈 (上不去的话参见第0条)
 
 Q5: 如何更换头像？  
-A5: 参阅: [mycard:头像](https://github.com/zh99998/mycard/wiki/mycard:%E5%A4%B4%E5%83%8F)
+A5: 参阅: [mycard:头像](https://github.com/mycard/mycard/wiki/mycard:%E5%A4%B4%E5%83%8F)
 
 Q6: 为什么我无法连接到服务器？  
 A61: 请注意自己的mycard是否为最新版本，打开mycard即可自动更新至最新版  
