@@ -52,6 +52,8 @@
 
 * [MyCard官网](http://my-card.in/)
 
+* [管理员目录及联系方式](https://github.com/mycard/mycard/wiki/mycard:%E7%AE%A1%E7%90%86%E7%BB%84)
+
 * [Google+ mycard社群](https://plus.google.com/communities/112748610591305626436)
 
 * [项目主页](https://github.com/zh99998/mycard)
