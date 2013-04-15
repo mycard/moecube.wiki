@@ -1,4 +1,4 @@
-****引索****
+
 
 Q0: **论坛上不去**  
 A0: [mycard论坛](https://plus.google.com/communities/112748610591305626436) 在 [Google+](https://plus.google.com/) , 中国大陆用户需要翻墙
