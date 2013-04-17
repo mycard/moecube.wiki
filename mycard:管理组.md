@@ -6,11 +6,11 @@ zh99998 <zh99998@gmail.com> [+神楽坂玲奈](https://plus.google.com/101873829
 【T菌】
 Trickster <nekokun@lolidaisuki.net> [+松岡修造](https://plus.google.com/107622002210434606023)    
 
-【虱子】
-Wind2009 <wind.jackey@qq.com> [+Jackey Zack](https://plus.google.com/105571449472658939010)
-
 【神棍】
 悼亡圣约 <Druids7@yeah.net> [+打工战士](https://plus.google.com/111066110858448462561)   
+
+【虱子】
+Wind2009 <wind.jackey@qq.com> [+Jackey Zack](https://plus.google.com/105571449472658939010)
 
 【西瓜】
 能干の西瓜 <1287712682@qq.com> [+能干的西瓜](https://plus.google.com/117644345353259415557)        
