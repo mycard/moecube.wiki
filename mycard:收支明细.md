@@ -52,8 +52,16 @@
       <td>2013-4-6</td><td>抠鼻屎</td><td>捐款</td><td>$5</td><td>1238.2+$5</td><td>chrome开发者账号</td>
     </tr><tr>
       <td>2013-4-6</td><td>zh99998</td><td>chrome</td><td>-$5</td><td>1238.2</td><td>chrome开发者账号</td>
-    </tr>
-      <td>2013-4-9</td><td>godsay</td><td>捐款</td><td>5</td><td>1243.2</td><td>mycard用户名:godsay</td>
+    </tr><tr>
+      <td>2013-4-11</td><td>u2zaxiana</td><td>捐款</td><td>5</td><td>1243.2</td><td>用户名：u2zaxiana PS:小小心意请继续加油</td>
+    </tr><tr>
+      <td>2013-4-12</td><td>-</td><td>捐款</td><td>1</td><td>1244.2</td><td>强烈建议竞技房采用积分系统，强退成风。</td>
+    </tr><tr>
+      <td>2013-4-27</td><td>zh99998</td><td>服务器</td><td>-320</td><td>924.2</td><td>ultrakvm 2048</td>
     </tr>
 </tbody>
 </table>
+
+
+
+
