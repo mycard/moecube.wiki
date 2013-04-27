@@ -29,35 +29,35 @@
     </tr><tr>
       <td>2013-2-28</td><td>-</td><td>捐款</td><td>1</td><td>1167.02</td><td>支持一下</td>
     </tr><tr>
-      <td>2013-3-1</td><td>zh99998</td><td>服务器</td><td>-320</td><td>847.2</td><td>ultrakvm 2048 月付</td>
+      <td>2013-3-1</td><td>zh99998</td><td>服务器</td><td>-320</td><td>847.02</td><td>ultrakvm 2048 月付</td>
     </tr><tr>
-      <td>2013-3-2</td><td>天之痕</td><td>捐款</td><td>50</td><td>897.2</td><td>MYCARD用户名：天之痕</td>
+      <td>2013-3-2</td><td>天之痕</td><td>捐款</td><td>50</td><td>897.02</td><td>MYCARD用户名：天之痕</td>
     </tr><tr>
-      <td>2013-3-10</td><td>馆长脸</td><td>捐款</td><td>500</td><td>1397.2</td><td>馆长脸</td>
+      <td>2013-3-10</td><td>馆长脸</td><td>捐款</td><td>500</td><td>1397.02</td><td>馆长脸</td>
     </tr><tr>
-      <td>2013-3-10</td><td>-</td><td>捐款</td><td>8</td><td>1405.2</td><td>剩的</td>
+      <td>2013-3-10</td><td>-</td><td>捐款</td><td>8</td><td>1405.02</td><td>剩的</td>
     </tr><tr>
-      <td>2013-3-10</td><td>-</td><td>捐款</td><td>3</td><td>1408.2</td><td>还有剩的</td>
+      <td>2013-3-10</td><td>-</td><td>捐款</td><td>3</td><td>1408.02</td><td>还有剩的</td>
     </tr><tr>
-      <td>2013-3-12</td><td>-</td><td>捐款</td><td>20</td><td>1428.2</td><td>聊作支持 感谢分享</td>
+      <td>2013-3-12</td><td>-</td><td>捐款</td><td>20</td><td>1428.02</td><td>聊作支持 感谢分享</td>
     </tr><tr>
-      <td>2013-3-14</td><td>hbsucks</td><td>捐款</td><td>10</td><td>1438.2</td><td>hbsucks</td>
+      <td>2013-3-14</td><td>hbsucks</td><td>捐款</td><td>10</td><td>1438.02</td><td>hbsucks</td>
     </tr><tr>
-      <td>2013-3-22</td><td>-</td><td>捐款</td><td>20</td><td>1458.2</td><td>加油，我支持你</td>
+      <td>2013-3-22</td><td>-</td><td>捐款</td><td>20</td><td>1458.02</td><td>加油，我支持你</td>
     </tr><tr>
-      <td>2013-3-25</td><td>zh99998</td><td>服务器</td><td>-320</td><td>1138.2</td><td>ultrakvm 2048 月付</td>
+      <td>2013-3-25</td><td>zh99998</td><td>服务器</td><td>-320</td><td>1138.02</td><td>ultrakvm 2048 月付</td>
     </tr><tr>
-      <td>2013-4-6</td><td>夏离</td><td>捐款</td><td>100</td><td>1238.2</td><td>夏离</td>
+      <td>2013-4-6</td><td>夏离</td><td>捐款</td><td>100</td><td>1238.02</td><td>夏离</td>
     </tr><tr>
-      <td>2013-4-6</td><td>抠鼻屎</td><td>捐款</td><td>$5</td><td>1238.2+$5</td><td>chrome开发者账号</td>
+      <td>2013-4-6</td><td>抠鼻屎</td><td>捐款</td><td>$5</td><td>1238.02+$5</td><td>chrome开发者账号</td>
     </tr><tr>
-      <td>2013-4-6</td><td>zh99998</td><td>chrome</td><td>-$5</td><td>1238.2</td><td>chrome开发者账号</td>
+      <td>2013-4-6</td><td>zh99998</td><td>chrome</td><td>-$5</td><td>1238.02</td><td>chrome开发者账号</td>
     </tr><tr>
-      <td>2013-4-11</td><td>u2zaxiana</td><td>捐款</td><td>5</td><td>1243.2</td><td>用户名：u2zaxiana PS:小小心意请继续加油</td>
+      <td>2013-4-11</td><td>u2zaxiana</td><td>捐款</td><td>5</td><td>1243.02</td><td>用户名：u2zaxiana PS:小小心意请继续加油</td>
     </tr><tr>
-      <td>2013-4-12</td><td>-</td><td>捐款</td><td>1</td><td>1244.2</td><td>强烈建议竞技房采用积分系统，强退成风。</td>
+      <td>2013-4-12</td><td>-</td><td>捐款</td><td>1</td><td>1244.02</td><td>强烈建议竞技房采用积分系统，强退成风。</td>
     </tr><tr>
-      <td>2013-4-27</td><td>zh99998</td><td>服务器</td><td>-320</td><td>924.2</td><td>ultrakvm 2048</td>
+      <td>2013-4-27</td><td>zh99998</td><td>服务器</td><td>-320</td><td>924.02</td><td>ultrakvm 2048</td>
     </tr>
 </tbody>
 </table>
