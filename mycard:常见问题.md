@@ -1,4 +1,3 @@
-
 Q0: **论坛上不去**  
 A0: [mycard论坛](https://plus.google.com/communities/112748610591305626436) 在 [Google+](https://plus.google.com/) , 中国大陆用户需要翻墙
 
@@ -26,7 +25,7 @@ Q7: 为什么我的大厅列表一片空白？
 A7: 请调整「房间筛选」，确保没有把服务器全部勾掉，还是不行请到 [mycard社群](https://plus.google.com/communities/112748610591305626436) 发帖反馈 (上不去的话参见第0条)
 
 Q8: **为什么无法认证**  
-A8: 未知原因，可进入灰名房间（D E前缀房间），房间筛选把第一个勾掉即可
+A8: 如果是Google账号，请参阅 [[用户](https://github.com/mycard/mycard/wiki/%E7%94%A8%E6%88%B7#google)]； 如果是mycard账号，请联系 zh99998 <zh99998@gmail.com>
 
 Q9: **为什么游戏的时候字体变为方块**  
 A9: 按R
