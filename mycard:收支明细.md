@@ -58,10 +58,14 @@
       <td>2013-4-12</td><td>-</td><td>捐款</td><td>1</td><td>1244.02</td><td>强烈建议竞技房采用积分系统，强退成风。</td>
     </tr><tr>
       <td>2013-4-27</td><td>zh99998</td><td>服务器</td><td>-320</td><td>924.02</td><td>ultrakvm 2048</td>
+    </tr><tr>
+      <td>2013-4-30</td><td>mjss</td><td>捐款</td><td>100</td><td>1024.02</td><td>my card捐款 mjss</td>
+    </tr><tr>
+      <td>2013-4-30</td><td>-</td><td>捐款</td><td>100</td><td>1124.02</td><td>	
+钱不多，略表心意。维护辛苦了---萌即正义</td>
     </tr>
 </tbody>
 </table>
-
 
 
 
