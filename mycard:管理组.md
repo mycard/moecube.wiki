@@ -12,6 +12,9 @@ Trickster <nekokun@lolidaisuki.net> [+松岡修造](https://plus.google.com/1076
 【虱子】
 Wind2009 <wind.jackey@qq.com> [+Jackey Zack](https://plus.google.com/105571449472658939010)
 
+【苍血】
+苍血genya <630121976@qq.com> [+Leo Li](https://plus.google.com/111460015355765413943)
+
 【西瓜】
 能干の西瓜 <1287712682@qq.com> [+能干的西瓜](https://plus.google.com/117644345353259415557)        
 
@@ -19,7 +22,10 @@ Wind2009 <wind.jackey@qq.com> [+Jackey Zack](https://plus.google.com/10557144947
 萌の狐 <sageyujd@gmail.com> [+黑狐狸](https://plus.google.com/112630236766009424586)
 
 【秀吉】
-神様と秀吉 <aaabacDJY@gmail.com> [+木下秀吉](https://plus.google.com/113632567782828267945/)
+神様と秀吉 <aaabacDJY@gmail.com> [+木下秀吉](https://plus.google.com/113632567782828267945)
+
+【四季】
+四季映姬 <251536512@qq.com> [+四季映姬](https://plus.google.com/104300980433148449439)
 
 【星零】
 星零 <281319495@qq.com> [+星零](https://plus.google.com/116959813117213077813) 
