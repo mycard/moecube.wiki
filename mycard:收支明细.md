@@ -69,7 +69,7 @@
       <td>2013-5-12</td><td>tong0877</td><td>捐款</td><td>8.66</td><td>954.68</td><td>tong0877 支持！加油！余额不足……
 </td>
     </tr><tr>
-      <td>2013-5-19</td><td>hbsucks</td><td>捐款</td><td>3</td><td>957.68</td><td>- -.............剩下的。。</td>
+      <td>2013-5-19</td><td>-</td><td>捐款</td><td>3</td><td>957.68</td><td>- -.............剩下的。。</td>
     </tr>
 </tbody>
 </table>
