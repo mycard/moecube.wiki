@@ -56,4 +56,4 @@
 
 * [Google+ mycard社群](https://plus.google.com/communities/112748610591305626436)
 
-* [项目主页](https://github.com/zh99998/mycard)
+* [项目主页](https://github.com/mycard/mycard)
