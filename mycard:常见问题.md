@@ -11,11 +11,15 @@ Q3: 如何关闭音乐？
 A3: 标题菜单-设置-BGM-去掉勾
 
 Q4: 为什么老是提示“出现一个Bug”？&为什么一按登陆就黑屏？  
-A4: 请注意自己登陆的是iduel区还是ygocore区，mycard不支持iduel区对战。还是不行请到 [mycard社群](https://plus.google.com/communities/112748610591305626436) 发帖反馈 (上不去的话参见第0条)
+A4: 请注意自己登陆的是iduel区还是ygocore区，mycard不支持iduel区对战。之后，请尝试重启电脑。如果还是不行，请到 [mycard社群](https://plus.google.com/communities/112748610591305626436) 发帖反馈 (上不去的话参见第0条)
 
 Q5: 登陆时显示解析服务器地址失败？
 A5: 如果是以Mycard用户登陆的话, 请在登陆时去掉用户名中「@」后的内容.
      Gmail用户请将DNS修改成8.8.8.8, 208.67.222.222
+
+Q5：登陆时显示“解析服务器失败”怎么办？
+A5：如果是以Mycard用户登陆的话，青在登陆时去掉用户名中「@」后的内容。
+　　　Gmail用户请将DNS修改成8.8.8.8 208.67.222.222
 
 Q6: 如何更换头像？  
 A6: 参阅: [mycard:头像](https://github.com/mycard/mycard/wiki/mycard:%E5%A4%B4%E5%83%8F)
