@@ -70,7 +70,11 @@
 </td>
     </tr><tr>
       <td>2013-5-19</td><td>-</td><td>捐款</td><td>3</td><td>957.68</td><td>- -.............剩下的。。</td>
+    </tr><tr>
+      <td>2013-5-21</td><td>z奇犽</td><td>捐款</td><td>36</td><td>993.68</td><td>z奇犽</td>
+    </tr><tr>
+      <td>2013-5-26</td><td>zh99998</td><td>服务器</td><td>-320</td><td>673.68</td><td>ultrakvm 2048</td>
     </tr>
+
 </tbody>
 </table>
-
