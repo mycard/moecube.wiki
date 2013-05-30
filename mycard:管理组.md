@@ -18,8 +18,8 @@ Wind2009 <wind.jackey@qq.com> [+Jackey Zack](https://plus.google.com/10557144947
 【西瓜】
 能干の西瓜 <1287712682@qq.com> [+能干的西瓜](https://plus.google.com/117644345353259415557)        
 
-【狐狸】
-萌の狐 <sageyujd@gmail.com> [+黑狐狸](https://plus.google.com/112630236766009424586)
+【E触】
+猫小萌° <2418266038@qq.com> [+紫苑寺有子](https://plus.google.com/101540412118257438904)
 
 【秀吉】
 神様と秀吉 <aaabacDJY@gmail.com> [+木下秀吉](https://plus.google.com/113632567782828267945)
