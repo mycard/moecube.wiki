@@ -21,9 +21,6 @@ Wind2009 <wind.jackey@qq.com> [+Jackey Zack](https://plus.google.com/10557144947
 【E触】
 猫小萌° <2418266038@qq.com> [+紫苑寺有子](https://plus.google.com/101540412118257438904)
 
-【秀吉】
-神様と秀吉 <aaabacDJY@gmail.com> [+木下秀吉](https://plus.google.com/113632567782828267945)
-
 【四季】
 四季映姬 <251536512@qq.com> [+四季映姬](https://plus.google.com/104300980433148449439)
 
