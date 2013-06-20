@@ -77,14 +77,14 @@
     </tr><tr>
       <td>2013-6-3</td><td>冥府王子</td><td>捐款</td><td>100.00</td><td>773.68</td><td>冥府王子（就在群里）</td>
     </tr><tr>
-      <td>2013-6-6</td>惊觉不知烂柯年<td></td><td>捐款</td><td>20</td><td>793.68</td><td>“惊觉不知烂柯年”支持mycard</td>
+      <td>2013-6-6</td><td>惊觉不知烂柯年</td><td>捐款</td><td>20</td><td>793.68</td><td>“惊觉不知烂柯年”支持mycard</td>
     </tr><tr>
-      <td>2013-6-9</td>EKSin<td></td><td>捐款</td><td>50</td><td></td>843.68<td>不知道是CP12还是mycard</td>
+      <td>2013-6-9</td><td>EKSin</td><td>捐款</td><td>50</td><td></td>843.68<td>不知道是CP12还是mycard</td>
     </tr><tr>
       <td>2013-6-14</td><td>cheater</td><td>捐款</td><td>30</td><td>873.68</td><td>cheater</td>
     </tr><tr>
       <td>2013-6-16</td>	
-MS菌da☆ze<td></td><td>捐款</td><td>10</td><td>883.68</td><td>MS菌 测试下能收到？</td>
+<td>MS菌da☆ze</td><td>捐款</td><td>10</td><td>883.68</td><td>MS菌 测试下能收到？</td>
     </tr>
 </tbody>
 </table>
