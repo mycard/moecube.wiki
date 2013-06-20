@@ -74,7 +74,17 @@
       <td>2013-5-21</td><td>z奇犽</td><td>捐款</td><td>36</td><td>993.68</td><td>z奇犽</td>
     </tr><tr>
       <td>2013-5-26</td><td>zh99998</td><td>服务器</td><td>-320</td><td>673.68</td><td>ultrakvm 2048</td>
+    </tr><tr>
+      <td>2013-6-3</td><td>冥府王子</td><td>捐款</td><td>100.00</td><td>773.68</td><td>冥府王子（就在群里）</td>
+    </tr><tr>
+      <td>2013-6-6</td>惊觉不知烂柯年<td></td><td>捐款</td><td>20</td><td>793.68</td><td>“惊觉不知烂柯年”支持mycard</td>
+    </tr><tr>
+      <td>2013-6-9</td>EKSin<td></td><td>捐款</td><td>50</td><td></td>843.68<td>不知道是CP12还是mycard</td>
+    </tr><tr>
+      <td>2013-6-14</td><td>cheater</td><td>捐款</td><td>30</td><td>873.68</td><td>cheater</td>
+    </tr><tr>
+      <td>2013-6-16</td>	
+MS菌da☆ze<td></td><td>捐款</td><td>10</td><td>883.68</td><td>MS菌 测试下能收到？</td>
     </tr>
-
 </tbody>
 </table>
