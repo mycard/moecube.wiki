@@ -79,7 +79,7 @@
     </tr><tr>
       <td>2013-6-6</td><td>惊觉不知烂柯年</td><td>捐款</td><td>20</td><td>793.68</td><td>“惊觉不知烂柯年”支持mycard</td>
     </tr><tr>
-      <td>2013-6-9</td><td>EKSin</td><td>捐款</td><td>50</td><td></td>843.68<td>不知道是CP12还是mycard</td>
+      <td>2013-6-9</td><td>EKSin</td><td>捐款</td><td>50</td><td>843.68</td><td>不知道是CP12还是mycard</td>
     </tr><tr>
       <td>2013-6-14</td><td>cheater</td><td>捐款</td><td>30</td><td>873.68</td><td>cheater</td>
     </tr><tr>
