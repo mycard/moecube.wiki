@@ -5,35 +5,50 @@ zh99998
 <zh99998@gmail.com>     
 [+神楽坂玲奈](https://plus.google.com/101873829070855379840)
 
-【T菌】      
-Trickster      
-<nekokun@lolidaisuki.net>       
-[+松岡修造](https://plus.google.com/107622002210434606023)    
-
 【神棍】     
 悼亡圣约      
 <Druids7@yeah.net>      
 [+打工战士](https://plus.google.com/111066110858448462561)   
 
+【T菌】      
+Trickster      
+<nekokun@lolidaisuki.net>       
+[+松岡修造](https://plus.google.com/107622002210434606023)    
+
 【虱子】      
 Wind2009       
 <wind.jackey@qq.com>       
 [+Jackey Zack](https://plus.google.com/105571449472658939010)
+       
+【AG】     
+八音            
+<m827073274@gmail.com>          
+[+Mobius Mei](https://plus.google.com/114420972945508107240)     
 
-【苍血】      
-苍血genya        
-<630121976@qq.com>      
-[+Leo Li](https://plus.google.com/111460015355765413943)
+【E】    
+猫小萌°    
+<2418266038@qq.com>        
+[+紫苑寺有子](https://plus.google.com/101540412118257438904)           
+
+【②】      
+魔人闇      
+<281319495@qq.com>  
+[+c hieh](https://plus.google.com/115408281782027530675)    
 
 【西瓜】       
 能干の西瓜       
 <1287712682@qq.com>       
-[+能干的西瓜](https://plus.google.com/117644345353259415557)        
+[+能干的西瓜](https://plus.google.com/117644345353259415557)   
 
-【E触】    
-猫小萌°    
-<2418266038@qq.com>        
-[+紫苑寺有子](https://plus.google.com/101540412118257438904)
+【皮蛋】     
+皮蛋            
+<183537904@qq.com>          
+[+bryan zhou](https://plus.google.com/108991155502613405050)     
+
+【忧雪】
+霜月冬音       
+<snow-heart@moe9th.com>      
+[+霜月 とうね](https://plus.google.com/115260304352846637411)       
 
 【四季】      
 四季映姬      
@@ -43,4 +58,9 @@ Wind2009
 【星零】      
 星零            
 <281319495@qq.com>        
-[+星零](https://plus.google.com/116959813117213077813) 
+[+星零](https://plus.google.com/116959813117213077813)    
+
+【修娘】    
+竹丶小修             
+<594773441@qq.com>      
+[+竹小修](https://plus.google.com/109111568729246334266)       
