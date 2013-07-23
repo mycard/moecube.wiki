@@ -40,6 +40,23 @@ $ [sudo] apt-get install gcc make ruby1.9.3 libsqlite-dev libsdl-dev libsdl-imag
 $ [sudo] gem install rubysdl eventmachine em-http-request xmpp4r locale i18n ruby-ogginfo sqlite3 zip websocket net-http-pipeline --no-ri --no-rdoc
 ```
 
+## Arch Linux x86-64 (未测试)
+```bash
+#!/bin/bash
+sudo -i
+pacman -S --noconfirm ruby wqy-microhei
+yaourt -S --noconfirm ruby-bundler
+bundle init
+echo "# A sample Gemfile" > ~/Gemfile
+echo "source \\"http://gems.gzruby.org/\\"" >> ~/Gemfile
+echo "" >> ~/Gemfile
+echo "# gem "rails"" >> ~/Gemfile
+echo "---" > ~/.gemrc
+echo ":sources:" >> ~/.gemrc
+echo "- http://gems.gzruby.org/" >> ~/.gemrc
+echo "gem: --no-rdoc --no-ri" >> ~/.gemrc
+gem install rubysdl eventmachine em-http-request xmpp4r locale i18n ruby-ogginfo sqlite3 zip websocket net-http-pipeline --no-ri --no-rdoc
+```
 ## 运行
 ```bash
 $ cd </path/to/mycard>
