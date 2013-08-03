@@ -19,16 +19,21 @@ Trickster
 Wind2009       
 <wind.jackey@qq.com>       
 [+Jackey Zack](https://plus.google.com/105571449472658939010)
-       
+    
+【yeye】     
+yeyeyeah            
+<903879753@qq.com>          
+[+叶耶耶](https://plus.google.com/112452379444344044993)  
+   
 【AG】     
 八音            
 <m827073274@gmail.com>          
 [+Mobius Mei](https://plus.google.com/114420972945508107240)     
-
-【E】    
-猫小萌°    
-<2418266038@qq.com>        
-[+紫苑寺有子](https://plus.google.com/101540412118257438904)           
+            
+【公主】    
+冥府王子    
+<429611299@qq.com>        
+[+王梓安](https://plus.google.com/101024171272514096034)               
 
 【②】      
 魔人闇      
@@ -53,7 +58,12 @@ Wind2009
 【四季】      
 四季映姬      
 <251536512@qq.com>        
-[+四季映姬](https://plus.google.com/104300980433148449439)
+[+四季映姬](https://plus.google.com/104300980433148449439)   
+
+【H喵】    
+五十岚樱庭    
+<2418266038@qq.com>        
+[+紫苑寺有子](https://plus.google.com/101540412118257438904)    
 
 【星零】      
 星零            
