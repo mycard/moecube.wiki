@@ -44,8 +44,8 @@ $ [sudo] gem install rubysdl eventmachine em-http-request xmpp4r locale i18n rub
 ```bash
 #!/bin/bash
 sudo -i
-pacman -S --noconfirm ruby wqy-microhei
-yaourt -S --noconfirm ruby-bundler
+pacman -S --noconfirm --needed ruby wqy-microhei
+yaourt -S --noconfirm --needed ruby-bundler
 bundle init
 echo "# A sample Gemfile" > ~/Gemfile
 echo "source \\"http://gems.gzruby.org/\\"" >> ~/Gemfile
