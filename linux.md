@@ -44,6 +44,7 @@ $ [sudo] gem install rubysdl eventmachine em-http-request xmpp4r locale i18n rub
 ```bash
 #!/bin/bash
 sudo -i
+pacman -Sqs "^sdl_" | xargs pacman -S --noconfirm --needed
 pacman -S --noconfirm --needed ruby wqy-microhei
 yaourt -S --noconfirm --needed ruby-bundler
 bundle init
