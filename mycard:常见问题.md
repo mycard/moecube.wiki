@@ -23,10 +23,10 @@ A6: 标题菜单-设置-BGM-去掉勾
 Q7: 为什么我的大厅列表一片空白？  
 A7: 刚刚登陆时会读取大厅列表，请稍等。如果一直无法显示，请调整「房间筛选」，确保没有把服务器全部勾掉，还是不行请到 [mycard社群](https://plus.google.com/communities/112748610591305626436) 发帖反馈 
 
-Q8: 如何更换头像？  
+Q8: **如何更换头像？**  
 A8: 参阅: [mycard:头像](https://github.com/mycard/mycard/wiki/mycard:%E5%A4%B4%E5%83%8F) 
 
-Q9: **为什么无法认证**  
+Q9: 为什么无法认证  
 A9: 如果是Google账号，请参阅 [[用户](https://github.com/mycard/mycard/wiki/%E7%94%A8%E6%88%B7#google)]； 如果是mycard账号，请联系 zh99998 <zh99998@gmail.com>或到 [mycard论坛](forum.my-card.in) 发帖反馈
 
 ### ygopro(ygocore)问题
@@ -37,7 +37,7 @@ Q11: **为什么游戏的时候字体变为方块**
 A11: 按R 派生版本按F5
 
 Q11：为什么打完一局后换side时会无反应？&为什么经常提示内存不能为read？&为什么我的游戏的帧率(左上角的数字)极低？  
-A11-1:可尝试用记事本打开mycard\ygocore\中的system.conf文件，找到use_d3d，其后边的数值原来是0就改成1，原来是1就改成0。
+A11-1:可尝试用记事本打开mycard\ygocore\中的system.conf文件，找到use_d3d，其后边的数值原来是0就改成1，原来是1就改成0。  
 A11-2：下载“驱动精灵”更新显卡驱动。
 
 Q12：卡片效果出现bug。  
