@@ -49,7 +49,7 @@ pacman -S --noconfirm --needed ruby wqy-microhei
 yaourt -S --noconfirm --needed ruby-bundler
 bundle init
 echo "# A sample Gemfile" > ~/Gemfile
-echo "source \\"http://gems.gzruby.org/\\"" >> ~/Gemfile
+echo "source \"https://ruby.taobao.org/\"" >> ~/Gemfile
 echo "" >> ~/Gemfile
 echo "# gem "rails"" >> ~/Gemfile
 echo "---" > ~/.gemrc
