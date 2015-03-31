@@ -54,7 +54,7 @@ echo "" >> ~/Gemfile
 echo "# gem "rails"" >> ~/Gemfile
 echo "---" > ~/.gemrc
 echo ":sources:" >> ~/.gemrc
-echo "- http://gems.gzruby.org/" >> ~/.gemrc
+echo "- https://ruby.taobao.org/" >> ~/.gemrc
 echo "gem: --no-rdoc --no-ri" >> ~/.gemrc
 gem install rubysdl eventmachine em-http-request xmpp4r locale i18n ruby-ogginfo sqlite3 zip websocket net-http-pipeline --no-ri --no-rdoc
 ```
